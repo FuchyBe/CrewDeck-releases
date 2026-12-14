@@ -1,0 +1,26 @@
+name: Demande d'avion / Aircraft request
+description: Demander la prise en charge d'un avion / Request support for an aircraft
+labels: [aircraft]
+body:
+  - type: input
+    id: aircraft
+    attributes:
+      label: Avion / Aircraft
+      placeholder: ex. FSS 727
+    validations:
+      required: true
+  - type: input
+    id: developer
+    attributes:
+      label: Éditeur / Developer
+    validations:
+      required: true
+  - type: dropdown
+    id: crew
+    attributes:
+      label: Équipage / Crew
+      options: [2 pilotes / 2 pilots, 2 pilotes + flight engineer, 1 pilote / single pilot]
+  - type: textarea
+    id: notes
+    attributes:
+      label: Remarques / Notes

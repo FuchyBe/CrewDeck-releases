@@ -1,0 +1,35 @@
+name: Bug
+description: Quelque chose ne marche pas / Something is broken
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version de CrewDeck / CrewDeck version
+      placeholder: ex. 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: aircraft
+    attributes:
+      label: Avion et version / Aircraft and version
+      placeholder: ex. Fenix A320 2.x
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Rôle / Role
+      options: [Hôte / Host, Copilote / Copilot, Flight engineer, Jumpseat]
+  - type: textarea
+    id: what
+    attributes:
+      label: Que s'est-il passé ? / What happened?
+      description: Ce qui était attendu, ce qui s'est passé, et à quel moment du vol.
+    validations:
+      required: true
+  - type: textarea
+    id: audit
+    attributes:
+      label: Rapport d'audit / Audit report
+      description: Collez ou joignez le rapport d'audit de la session si possible.
